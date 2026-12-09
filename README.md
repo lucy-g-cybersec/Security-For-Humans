@@ -12,3 +12,14 @@ Independent agentic security advisory and tradecraft research for builders, oper
 
 ---
 *Powered by the Intelligent Foraging Framework — token efficiency, ecological restraint, and semantic security.*
+
+## PAWS™ Runtime Demo (E2B Sandbox)
+
+[![Security For Humans - PAWS™ Layer Runtime Demo](https://img.youtube.com/vi/Bg8wYjhKd2c/maxresdefault.jpg)](https://youtu.be/Bg8wYjhKd2c)
+
+Watch the runtime walkthrough inside an isolated **E2B sandbox**: [Security For Humans — PAWS™ Layer Runtime Demo](https://youtu.be/Bg8wYjhKd2c)
+
+- **Isolated E2B Sandbox Execution:** Plain-English fiduciary invariants defined upfront outside the model's probabilistic reasoning window.
+- **Out-of-Scope Action Blocked & Session Paused:** Unauthorized payment attempts are intercepted before execution and held in a deterministic wait-state even when session credentials are valid.
+- **In-Scope Actions Logged Cleanly:** Approved transactions proceed with an audit ID recorded for review.
+- **Active Fiduciary Discovery vs. Static Rule Dumps:** Anchors what matters to the human principal without bloating the context window with passive `.json` or `.md` rule dumps.
